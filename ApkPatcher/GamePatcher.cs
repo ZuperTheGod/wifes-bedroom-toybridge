@@ -237,7 +237,7 @@ static class GamePatcher
     // ================================================================================
     // Wife's Bedroom 1.5 is built with GameMaker 2024.14, whose compiler turns some array reads
     // (here: indexing the result of ds_list_find_value in the pill menu) into calls to an internal
-    // function, @@array_get@@. The newest official Android APK (1.4.2) carries the 2024.13 runner,
+    // function, @@array_get@@. The newest official Android APK (1.4.6) carries the 2024.13 runner,
     // which doesn't have it, and refuses to start: "Error on load / Unable to find function
     // @@array_get@@" (seen on the emulator with 1.5's untouched data.win). array_get() is the
     // public function that does the same and has been in the runner for years, so the code using

@@ -171,7 +171,7 @@ try
             // A mod's game data has to suit the GameMaker engine inside the APK. Checked from the
             // files, so it keeps working for mod and game versions that don't exist yet:
             //  - The engine's version: the APK's own game data was built together with its engine,
-            //    so its version is the engine's (official 1.5 APK: 2024.14, 1.4.2 APK: 2024.13).
+            //    so its version is the engine's (official 1.5 APK: 2024.14, 1.4.6 APK: 2024.13).
             //    An APK this tool already patched may carry swapped-in data, so the engine itself
             //    corrects it: only 2024.14 and later contain "@@array_get@@".
             //  - OLDER data in a newer engine crashes about two seconds after start (native SIGSEGV
@@ -217,7 +217,7 @@ try
             Console.WriteLine($"Replacing it with: {replaceDataPath}");
             File.Copy(replaceDataPath, tempDataFile, overwrite: true);
             // A data file from a newer GameMaker than this APK's runner (Wife's Bedroom 1.5 into
-            // the 1.4.2 APK) can call runner functions the APK doesn't have - see
+            // the 1.4.6 APK) can call runner functions the APK doesn't have - see
             // GamePatcher.FixNewerRuntimeCalls.
             string? compatNote = GamePatcher.FixNewerRuntimeCalls(tempDataFile);
             if (compatNote is not null)
@@ -698,7 +698,7 @@ static (int ExitCode, string Output) RunProcess(string fileName, string argument
 // Which Android APK to start from for game data of a given GameMaker version (major*1000+minor).
 static string ApkFor(long dataVersion) => dataVersion switch
 {
-    <= 2024013 => "the Wife's Bedroom 1.4.2 Android APK (it matches mods built on 1.4, like DeepRoom and ModRoom)",
+    <= 2024013 => "the Wife's Bedroom 1.4.6 Android APK (it matches mods built on 1.4, like DeepRoom and ModRoom)",
     2024014 => "the official Wife's Bedroom 1.5 Android APK (it matches mods built on 1.5)",
     _ => $"the Android APK of the Wife's Bedroom version this mod is built on (one made with GameMaker {dataVersion / 1000}.{dataVersion % 1000})",
 };

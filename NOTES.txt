@@ -2520,3 +2520,10 @@ publicly.
   - Side finding: the bridge's 30 Hz loop actually runs every ~47 ms on Windows (Task.Delay
     granularity). Not changed.
   - Not verified: a real Bluetooth toy, a real phone, what lead value suits which toy.
+
+  2026-11-29: "1.4.2" -> "1.4.6"
+  - The official 1.4 Android APK says versionName 1.4.6 (versionCode 1004006, developer-signed,
+    same certificate as the official 1.5 APK); "1.4.2" only ever came from this project's own
+    file name (wifes_bedroom-android-v1.4.2.apk, a build of that 1.4.6 APK with mods bundled).
+    The official download now only offers 1.5, so newcomers will be pointed at 1.4.6; docs and
+    ApkPatcher's wrong-APK message now say 1.4.6. Not hosted here (developer's game).

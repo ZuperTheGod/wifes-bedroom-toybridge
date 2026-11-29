@@ -317,7 +317,7 @@ engine of its own GameMaker version:
 
   - Plain Wife's Bedroom 1.5: the official 1.5 Android APK.
   - A mod built on 1.4 - DeepRoom (3.5.2, 4.0), ModRoom 3.2 and the like:
-    the Wife's Bedroom 1.4.2 Android APK, with "Replace game content" set to
+    the Wife's Bedroom 1.4.6 Android APK, with "Replace game content" set to
     the mod's data.win. On the 1.5 APK these crash about two seconds after
     the game starts.
 
@@ -328,7 +328,7 @@ and game versions that come out later:
   - mod data OLDER than the engine: stops before building anything and says
     which APK to pick instead (this combination crashes on start);
   - mod data NEWER than the engine: fixes the engine functions it knows how
-    to (1.5 data runs on the 1.4.2 APK this way), and stops with the names of
+    to (1.5 data runs on the 1.4.6 APK this way), and stops with the names of
     any it can't, instead of building an APK that won't start.
 
 BUNDLED FOLDERS
@@ -353,7 +353,7 @@ the built-in toy client all work on it (tested: the official APK, shown as
 "Vanilla v1.5.7", with a bundled partner and a lover added on the phone).
 Steam features (Workshop, achievements) are not available on a phone.
 
-Only if you don't have the official 1.5 APK: the 1.4.2 Android APK with
+Only if you don't have the official 1.5 APK: the 1.4.6 Android APK with
 "Replace game content" set to the PC game's 1.5 data.win also works. 1.5 is
 built with a newer GameMaker than that APK, which made it stop at start-up
 ("Unable to find function @@array_get@@"); ApkPatcher now rewrites the few
